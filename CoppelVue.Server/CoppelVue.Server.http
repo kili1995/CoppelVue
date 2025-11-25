@@ -1,0 +1,6 @@
+@CoppelVue.Server_HostAddress = http://localhost:5214
+
+GET {{CoppelVue.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
